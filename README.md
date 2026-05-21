@@ -1,1 +1,4 @@
-# SC_302_Documentacion_Software_StephanieArrieta
+# SC\_302\_Documentacion\_Software\_StephanieArrieta
+
+Esta es mi primera práctica con GitHub.
+
